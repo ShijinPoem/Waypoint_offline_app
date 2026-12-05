@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Desktop/Khánh Hội/Waypoint/Waypointmain/dist"
+		},
+		{
+			"path": "../../../Desktop/Khánh Hội/Waypoint/Waypointmain/node_modules"
+		},
+		{
+			"path": "../../../Desktop/Khánh Hội/Waypoint/Waypointmain/public"
+		},
+		{
+			"path": "../../../Desktop/Khánh Hội/Waypoint/Waypointmain/src"
+		}
+	],
+	"settings": {}
+}
